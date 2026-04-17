@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ibl.ai)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "WebFetch(domain:termo.ai)"
+    ]
+  }
+}
